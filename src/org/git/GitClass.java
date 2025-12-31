@@ -6,6 +6,14 @@ public class GitClass {
 		
 		int a = 234234;
 		System.out.println(a);
+		
+		
+		
+		System.out.println("Data");
+		System.out.println("Data");
+	
+		System.out.println("Data");
+		System.out.println("Data");
 
 	}
 	
